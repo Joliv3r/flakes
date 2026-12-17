@@ -6,14 +6,14 @@
   outputs = { self, nixpkgs }:
     let
       system = "x86_64-linux";
-      version = "1.2.3";
+      version = "1.3.0";
       pkgs = import nixpkgs { inherit system; };
       sharedLibraries = with pkgs; [ glib libappindicator ];
       libPath = pkgs.lib.makeLibraryPath sharedLibraries;
       java = pkgs.openjdk;
       tnoodle-jar = pkgs.fetchurl {
         url = "https://github.com/thewca/tnoodle/releases/latest/download/TNoodle-WCA-${version}.jar";
-        hash = "sha256-6f9qFk7/7op+zcxcGBEdSqCdHeRxtx3iJIiaEoLZjNU=";
+        hash = "sha256-tRt30plmZxlblzfzG2lXmpxRKwqfVZD3Kmd6ZMdIEnk=";
       };
       tnoodle = pkgs.writeShellApplication {
         name = "tnoodle";
