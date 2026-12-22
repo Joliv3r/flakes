@@ -1,3 +1,7 @@
+> [!WARNING]
+> This repository is no longer maintained.
+> See [gitlab](https://gitlab.com/thejoliver/flakes) instead.
+
 # Flakes
 
 Here are some programs I sometimes want to run but requires dependecies I do not have or do not want to have system-wide.
